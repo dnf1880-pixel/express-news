@@ -14,3 +14,4 @@ archive/search-cache.json
 archive/consumed/
 archive/_data-before-*.json
 archive/_data-head.json
+archive/_*.mjs
